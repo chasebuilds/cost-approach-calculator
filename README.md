@@ -4,7 +4,7 @@
 
 **Live demo: https://chasebuilds.github.io/cost-approach-calculator/**
 
-**Enter a building, get a documented cost-approach value.** Every step is shown, from replacement cost new through each kind of depreciation to the indicated value, with a depreciation chart and a one-page print summary. Save a scenario as JSON, export the breakdown as CSV, or share it as a link. It runs in the browser; nothing is uploaded.
+**Enter a building, get a documented cost-approach value.** Every step is shown, from replacement cost new through each kind of depreciation to the indicated value, with a depreciation chart and a one-page print summary. Save a scenario as JSON, export the breakdown as CSV, or share it as a link. It runs in the browser; your files are not uploaded.
 
 > **This is an analysis and education tool, not an appraisal.** A USPAP-compliant appraisal requires a licensed or certified appraiser. The unit costs that ship with the app are **made-up placeholder figures**, not a licensed cost service. All default data is synthetic.
 
